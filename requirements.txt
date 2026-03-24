@@ -1,0 +1,9 @@
+pandas
+openpyxl
+numpy
+forallpeople
+pint
+handcalcs
+jupyterlab
+jupyterlab-execute-time
+catppuccin-jupyterlab
