@@ -3,6 +3,7 @@ openpyxl
 numpy
 forallpeople
 pint
+pint-pandas
 handcalcs
 jupyterlab
 jupyterlab-execute-time
