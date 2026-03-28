@@ -1,0 +1,7 @@
+[steel]
+density = 7850
+modulus = 200
+
+[aluminium]
+density = 2700
+modulus = 70
